@@ -17,17 +17,16 @@
 
 ## `$ cat sobre.md`
 
-Sou estudante de **Engenharia de Software** na Universidade Positivo (2026–2029) e estou construindo minha carreira em **Cibersegurança**.
+Sou estudante de **Engenharia de Software** na Universidade Positivo e estou construindo minha carreira em **Cibersegurança**, com foco atual em **segurança de aplicações web**, **Pentest** e **Bug Bounty**.
 
-Meus primeiros repositórios são de desenvolvimento web (HTML e CSS). De lá, avancei para SQL, C e Python e hoje meu foco é segurança da informação: estudo segurança de forma autodidata (incluindo a trilha **Pre Security** do TryHackMe), monto meu laboratório com **Kali Linux** em máquina virtual e usei IA para construir um **agente mentor de segurança defensiva**. Uso Linux (Ubuntu) no dia a dia.
-
-Me interesso pelos dois lados da área: a **ofensiva**, para entender como as coisas quebram, e a **defensiva**, para saber como proteger. Aprendo construindo, e cada estudo vira um repositório documentado.
+Minha jornada começou com desenvolvimento e programação. Hoje direciono meus estudos para entender como aplicações web podem ser vulneráveis, como identificar essas falhas e como documentar formas de corrigí-las. Pratico em ambientes autorizados, principalmente na **PortSwigger Web Security Academy**, utilizando **Burp Suite** e Kali Linux.
 
 **Como eu trabalho**
 
-- 🔎 Transformo problemas em hipóteses e testo uma a uma.
-- 📓 Documento o que aprendo (anotações, READMEs e laboratórios).
-- 🧪 Pratico apenas em ambientes de laboratório, com autorização.
+- Investigo o comportamento das aplicações e testo hipóteses de forma metódica.
+- Documento os laboratórios com relatórios técnicos e evidências.
+- Transformo o que estudo em projetos práticos e automações com Python.
+- Pratico somente em laboratórios e ambientes com autorização.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -35,13 +34,14 @@ Me interesso pelos dois lados da área: a **ofensiva**, para entender como as co
 
 <img src="assets/badges/python.svg" alt="Python" height="30"/> <img src="assets/badges/c.svg" alt="C" height="30"/> <img src="assets/badges/linux.svg" alt="Linux" height="30"/> <img src="assets/badges/ubuntu.svg" alt="Ubuntu" height="30"/> <img src="assets/badges/kali.svg" alt="Kali Linux" height="30"/> <img src="assets/badges/virtualbox.svg" alt="VirtualBox" height="30"/> <img src="assets/badges/git.svg" alt="Git" height="30"/> <img src="assets/badges/github.svg" alt="GitHub" height="30"/> <img src="assets/badges/mysql.svg" alt="MySQL" height="30"/> <img src="assets/badges/html.svg" alt="HTML5" height="30"/> <img src="assets/badges/css.svg" alt="CSS3" height="30"/>
 
-| Área | Em que estou trabalhando |
-|------|--------------------------|
-| 🛡️ **Cibersegurança** | Fundamentos de segurança da informação (tríade CIA, risco, vulnerabilidade, ameaça), análise defensiva de vulnerabilidades |
-| 🌐 **Redes** | Fundamentos de redes de computadores |
-| 🐧 **Linux** | Ubuntu como sistema principal; Kali Linux em VM para laboratório |
-| 💻 **Programação** | Python, C, SQL/MySQL, HTML e CSS |
-| 🔧 **Ferramentas** | Git, GitHub, VirtualBox |
+| Área | Conhecimentos e ferramentas |
+|------|-----------------------------|
+| 🛡️ **Segurança Web** | Authentication, Access Control, SQL Injection, IDOR |
+| 🔍 **Ferramentas** | Burp Suite, Kali Linux |
+| 🐧 **Sistemas** | Linux, Ubuntu |
+| 💻 **Programação** | Python, SQL/MySQL, C |
+| 🌐 **Plataformas** | PortSwigger Web Security Academy, TryHackMe |
+| 🧰 **Versionamento** | Git e GitHub |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -49,35 +49,29 @@ Me interesso pelos dois lados da área: a **ofensiva**, para entender como as co
 
 ### ⭐ Em destaque
 
-| Projeto | O que é | Tecnologias |
-|---------|---------|-------------|
-| [**security-agent**](https://github.com/toblergabriel/security-agent) | Agente de IA que atua como mentor de **segurança defensiva**. Estende o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) com uma skill de análise de vulnerabilidades (cenário → conceito → risco → investigação → correção), base de conhecimento de fundamentos de segurança e uma persona que ensina a pensar como analista. Inclui um exemplo de login com consulta parametrizada contra SQL Injection. | Markdown, `AGENTS.md`, Python, SQLite, Hermes + Claude Opus 4.6 |
-| [**sql_experience**](https://github.com/toblergabriel/sql_experience) | Estudo de SQL/MySQL com um banco fictício de loja: criação de tabelas e consultas. Base para entender como os dados são armazenados e consultados, conhecimento essencial para compreender falhas como SQL Injection. | SQL, MySQL |
+| Projeto | O que estou desenvolvendo |
+|---------|----------------------------|
+| [**cybersecurity-portifolio**](https://github.com/toblergabriel/cybersecurity-portifolio) | Portfólio de segurança web com **6 relatórios de laboratórios** da PortSwigger, cobrindo Authentication, Password Reset, SQL Injection e UNION-based SQLi. Inclui evidências e uma automação em Python para o laboratório Broken Brute-Force Protection. |
+| [**security-agent**](https://github.com/toblergabriel/security-agent) | Agente de IA voltado ao aprendizado de **segurança defensiva**, com orientação para análise de cenários, riscos, investigação e mitigação de vulnerabilidades. |
+| [**sql_experience**](https://github.com/toblergabriel/sql_experience) | Estudos práticos de SQL/MySQL com criação de tabelas e consultas, construindo a base para compreender vulnerabilidades como SQL Injection. |
 
-<!--
-  Quando o repositório do projeto de automação de vagas estiver público, descomente e ajuste o link:
+### 🧱 Primeiros projetos
 
-| [**vagas-net**](https://github.com/toblergabriel/vagas-net) | Sistema de automação ponta a ponta para candidaturas: pontua a compatibilidade com cada vaga e adapta o currículo automaticamente. | n8n, PostgreSQL, Node.js, Groq API |
--->
-
-### 🧱 Base em desenvolvimento web
-
-Meus primeiros projetos, onde pratiquei HTML, CSS e organização de repositórios:
+Projetos iniciais de desenvolvimento web, nos quais pratiquei HTML, CSS e organização de repositórios:
 [Gabriel-Page](https://github.com/toblergabriel/Gabriel-Page) · [tourist-sites](https://github.com/toblergabriel/tourist-sites) · [Projeto-Travelgram](https://github.com/toblergabriel/Projeto-Travelgram) · [Pagina-receita](https://github.com/toblergabriel/Pagina-receita) · [Projeto-Noticias](https://github.com/toblergabriel/Projeto-Noticias)
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## `$ tail -f jornada.log`
 
-| Status | Item |
-|:------:|------|
-| 🟡 Ritmo mais leve | Trilha **Pre Security** no TryHackMe, com anotações organizadas por sala |
-| 🟢 Em andamento | Laboratório com **Kali Linux** no VirtualBox |
-| 🟢 Em andamento | Linguagem **C** (graduação) |
-| ✅ Concluído | Atividade de **SQL/MySQL** publicada no GitHub |
-| ✅ Concluído | Bolsa de estudos na **DIO** via Santander Open Academy |
-| ✅ Concluído | Agente de IA de segurança (**security-agent**) |
-| 🔜 Próximo | Avaliar o Certificado Profissional de Cibersegurança do Google |
+| Status | Etapa |
+|:------:|-------|
+| 🟢 Em andamento | Estudos práticos de **Web Application Security** na PortSwigger Web Security Academy |
+| 🟢 Em andamento | Documentação de laboratórios e construção do portfólio de segurança |
+| 🟢 Em andamento | Prática com **Burp Suite**, Kali Linux, Linux e Python |
+| ✅ Concluído | **Santander Cybersecurity Bootcamp** |
+| ✅ Concluído | 6 relatórios técnicos de laboratórios publicados no GitHub |
+| 🔜 Próximo | Expandir os estudos em SQL Injection, Authentication e outras vulnerabilidades web |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -94,10 +88,10 @@ Meus primeiros projetos, onde pratiquei HTML, CSS e organização de repositóri
 
 ## `$ cat objetivos.txt`
 
-- Construir uma carreira sólida em **cibersegurança**, passando pelos fundamentos de redes, Linux e segurança defensiva e ofensiva.
-- Continuar desenvolvendo **projetos práticos** e documentados, em vez de só acumular cursos.
-- Participar de **desafios técnicos** (como CTFs e salas práticas) e de comunidades da área.
-- Seguir aprendendo com quem já está na estrada: estou aberto a conversas, feedbacks e trocas de experiência.
+- Construir uma carreira em **Cibersegurança**, aprofundando meus conhecimentos em segurança de aplicações web.
+- Evoluir em **Pentest** e Bug Bounty por meio de prática consistente e responsável.
+- Fortalecer minha base em redes, Linux, programação e fundamentos de segurança.
+- Criar ferramentas, documentar descobertas e compartilhar meu aprendizado com a comunidade.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
